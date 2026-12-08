@@ -10,4 +10,4 @@ SRE | Open Source Developer | AWS Community Builder
 
 **Projects:** [DuckLocal](https://github.com/JetSquirrel/DuckLocal) · [CloudBridge](https://cloudbridge.jetsquirrel.cloud) · [Khonsu Graph](https://nyxlab.com)
 
-More about me: https://jetsquirrel.clou
+More about me: https://jetsquirrel.cloud

@@ -9,3 +9,5 @@ SRE | Open Source Developer | AWS Community Builder
 - Working primarily with Rust, Go, Python, Kubernetes, and AWS.
 
 **Projects:** [DuckLocal](https://github.com/JetSquirrel/DuckLocal) · [CloudBridge](https://cloudbridge.jetsquirrel.cloud) · [Khonsu Graph](https://nyxlab.com)
+
+More about me: https://jetsquirrel.clou
